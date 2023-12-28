@@ -1,6 +1,5 @@
 ## Madcamp_AndroidApp wiki
 
-***
 ### 01 소개
 Madcamp의 첫 번째 프로젝트입니다.
 
